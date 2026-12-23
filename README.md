@@ -1,4 +1,4 @@
-#+TITLE: ~Basic-Clock~
+# `Basic-Clock`
 
 ## Intro
 A very simple and basic **example** of `Qt` application.
