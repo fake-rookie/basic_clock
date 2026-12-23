@@ -4,4 +4,4 @@
 A very simple and basic **example** of `Qt` application.
 
 ## Screenshot
-  [](https://raw.githubusercontent.com/fake-rookie/basic_clock/master/screen.png)
+  ![Screenshot](https://raw.githubusercontent.com/fake-rookie/basic_clock/master/screen.png)
